@@ -5,7 +5,7 @@ An interactive Tableau dashboard that looks at customer value, profit drivers an
 
 🔗 **[View the live dashboard on Tableau Public](https://public.tableau.com/app/profile/debin.thapa6598/viz/Dashboard2_17959244521550/Dashboard1?publish=yes)**
 
-[![Dashboard preview]()]
+[![Dashboard preview](dsahboard2.png)]
 
 ## Business Questions Answered
 
